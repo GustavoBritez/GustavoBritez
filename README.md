@@ -26,7 +26,12 @@
 ## 🌟 Proyectos Destacados
 
 <table align="center">
-  <tr>
+  <tr>    
+    <td align="center" width="50%">
+      <h3> Carta App</h3>
+      <p>Plataforma que une actividades y bares en Ciudad Autonoma de Buenos aires</p>
+      <p><a href="https://www.cartaapp.com.ar">🔗 Ver Proyecto</a></p>
+    </td>
     <td align="center" width="50%">
       <h3>🎓 ApuntesHuv</h3>
       <p>Plataforma web colaborativa diseñada para estudiantes universitarios, permitiendo compartir recursos académicos y material de estudio de forma centralizada.</p>
